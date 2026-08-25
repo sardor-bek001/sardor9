@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sayohat va Ta'lim Kartalari</title>
+  <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- 1-karta: Okean Sahillari -->
+    <div class="box">
+      <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?q=80&w=600&auto=format&fit=crop" alt="Okean Sahillari">
+      <h1>Okean Sahillari</h1>
+      <p>Tinch okean sohillari bo'ylab unutilmas va maroqli sayohatlarni tashkil eting.</p>
+      <button onclick="sentFunc(this)">Yuborish</button>
+    </div>
+
+    <!-- 2-karta: Klassik Sayohat -->
+    <div class="box">
+      <img src="https://images.unsplash.com/photo-1490100667990-4fced8021649?q=80&w=600&auto=format&fit=crop" alt="Klassik Sayohat">
+      <h1>Klassik Sayohat</h1>
+      <p>Dunyo bo'ylab eng yaxshi poyabzal va sayohat kiyimlari to'plami bilan tanishing.</p>
+      <button onclick="sentFunc(this)">Yuborish</button>
+    </div>
+
+    <!-- 3-karta: Tog' Cho'qqilari -->
+    <div class="box">
+      <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?q=80&w=600&auto=format&fit=crop" alt="Tog' Cho'qqilari">
+      <h1>Tog' Cho'qqilari</h1>
+      <p>Baland tog'lar, musaffo havo va tog' sporti ixlosmandlari uchun maxsus tur.</p>
+      <button onclick="sentFunc(this)">Yuborish</button>
+    </div>
+
+    <!-- 4-karta: Kutubxona Koinoti -->
+    <div class="box">
+      <img src="https://images.unsplash.com/photo-1568667256549-094345857637?q=80&w=600&auto=format&fit=crop" alt="Kutubxona Koinoti">
+      <h1>Kutubxona Koinoti</h1>
+      <p>Eng so'nggi va ommabop kitoblarni qulay narxlarda onlayn xarid qiling.</p>
+      <button onclick="sentFunc(this)">Yuborish</button>
+    </div>
+  </div>
+
+  <script>
+    function sentFunc(btn) {
+      btn.innerText = "Yuborildi";
+      btn.classList.add('sent');
+      btn.disabled = true;
+    }
+  </script>
+
+</body>
+</html>
